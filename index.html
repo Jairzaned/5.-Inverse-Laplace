@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Inverse Laplace Transform Introduction</title>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f9;
+      padding: 2rem;
+      color: #333;
+    }
+    h1, h2, h3 {
+      color: #2a3d66;
+    }
+    .box {
+      background-color: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      max-width: 800px;
+      margin: auto;
+    }
+    ul {
+      margin-top: 0.5rem;
+    }
+    .math {
+      margin: 1rem 0;
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>🔄 Introduction to Inverse Laplace Transform</h1>
+
+    <p>The <strong>Inverse Laplace Transform</strong> is a method used to retrieve a time-domain function from its Laplace-domain representation.</p>
+
+    <h2>✨ Definition</h2>
+    <p>If</p>
+    <div class="math">\( \mathcal{L}\{f(t)\} = F(s) \)</div>
+    <p>then</p>
+    <div class="math">\( \mathcal{L}^{-1}\{F(s)\} = f(t) \)</div>
+
+    <p>Where:</p>
+    <ul>
+      <li><strong>\( f(t) \)</strong> is a function of time</li>
+      <li><strong>\( F(s) \)</strong> is its Laplace Transform</li>
+      <li><strong>\( \mathcal{L}^{-1} \)</strong> denotes the Inverse Laplace Transform</li>
+    </ul>
+
+    <h2>🧩 Why is it Useful?</h2>
+    <p>The Inverse Laplace Transform allows engineers and scientists to:</p>
+    <ul>
+      <li>Simplify the solution of <strong>linear differential equations</strong></li>
+      <li>Move from frequency-domain analysis to <strong>time-domain interpretation</strong></li>
+      <li>Understand how systems respond over time</li>
+    </ul>
+
+    <h2>🔧 Basic Applications</h2>
+    <ul>
+      <li><strong>Engineering & Control Systems:</strong> Step and impulse response analysis</li>
+      <li><strong>Electrical Circuits:</strong> Solve for time-dependent voltages and currents</li>
+      <li><strong>Mechanical Systems:</strong> Model motion and vibration dynamics</li>
+      <li><strong>Signal Processing:</strong> Evaluate time evolution after transformations</li>
+    </ul>
+  </div>
+</body>
+</html>
